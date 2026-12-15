@@ -1,0 +1,13 @@
+{
+  "name": "job-board-monitor",
+  "version": "1.0.0",
+  "description": "List open jobs from Greenhouse, Lever and Ashby job boards with an Apify Actor",
+  "type": "module",
+  "scripts": {
+    "start": "node monitor.mjs"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "apify-client": "^2.0.0"
+  }
+}
